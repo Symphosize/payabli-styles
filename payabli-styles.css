@@ -1,7 +1,14 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap");
 
 body {
-  font-family: "Montserrat", sans-serif !important;
-  background-color: red !important;
-  color: green !important;
+  font-family: "Montserrat", sans-serif;
+}
+
+label {
+  font-weight: 500;
+  font-size: 12px;
+}
+
+input::placeholder {
+  font-size: 14px;
 }
